@@ -1,0 +1,6 @@
+{
+  "name": "Audio Studio Lab",
+  "description": "Laboratorio portátil para estudiantes de producción musical: detector de BPM y tabla de delay, afinador cromático de precisión y entrenador auditivo de frecuencias.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
