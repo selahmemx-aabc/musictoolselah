@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-editorial: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    background-color: #050606;
+    color: #ffffff;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+
+  body {
+    margin: 0;
+    height: 100dvh;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    font-weight: 400;
+    background-color: #050606;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom studio tactile slider in emerald green (#10B981) with soft emerald halo */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 28px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+input[type="range"].studio-slider:focus {
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 9999px;
+  background: #1e2421;
+  border: 1px solid #28302c;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #10b981;
+  border: 2px solid #050606;
+  margin-top: -8px;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.16), 0 0 14px rgba(16, 185, 129, 0.55);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms ease;
+}
+
+input[type="range"].studio-slider:hover::-webkit-slider-thumb,
+input[type="range"].studio-slider:active::-webkit-slider-thumb {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.24), 0 0 18px rgba(16, 185, 129, 0.72);
+}
+
+input[type="range"].studio-slider::-moz-range-track {
+  height: 5px;
+  border-radius: 9999px;
+  background: #1e2421;
+  border: 1px solid #28302c;
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #10b981;
+  border: 2px solid #050606;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.16), 0 0 14px rgba(16, 185, 129, 0.55);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms ease;
+}
+
+input[type="range"].studio-slider:hover::-moz-range-thumb,
+input[type="range"].studio-slider:active::-moz-range-thumb {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.24), 0 0 18px rgba(16, 185, 129, 0.72);
+}
